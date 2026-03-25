@@ -1,0 +1,23 @@
+{
+  "name": "ai-chat-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "slides": "marp docs/slides/pitch-deck.md --pptx -o docs/slides/pitch-deck.pptx",
+    "slides:pdf": "marp docs/slides/pitch-deck.md --pdf -o docs/slides/pitch-deck.pdf",
+    "slides:html": "marp docs/slides/pitch-deck.md --html -o docs/slides/pitch-deck.html",
+    "slides:preview": "marp docs/slides/pitch-deck.md --preview",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:42693/git/bunbundesu/ai-chat-app"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@marp-team/marp-cli": "^4.3.1"
+  }
+}
